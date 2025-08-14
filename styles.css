@@ -221,3 +221,39 @@ body{
     width: 15%;
     text-align: center;
 }
+
+.languages {
+  width: 183.93px;
+  background-color: #e7f0ec;
+  border-radius: 14px;
+  position: relative;
+  margin: auto;
+}
+
+.tools {
+  width: 300px;
+  height: 847.06px;
+  background-color: white;
+  border-radius: 30px;
+  text-align: center;
+}
+
+/* Experience section */
+.container-experience {
+    width: 80%;
+    padding: 20px;
+    background-color: white;
+    border-radius: 29px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    margin: 20px auto;
+}
+
+.experience {
+  background-color: #E7F0EC;
+  padding: 28px;
+  margin-bottom: 24px;
+  border-radius: 29px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
+  transition: transform 0.3s ease, box-shadow 0.3s ease, background-color 0.3s ease;
+  display: flex;
+}
