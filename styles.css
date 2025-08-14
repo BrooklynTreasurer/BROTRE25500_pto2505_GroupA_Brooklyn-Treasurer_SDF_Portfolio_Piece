@@ -212,31 +212,53 @@ body{
 }
 
 /* Tools section */
-.container-tools{
-    background-color: white;
-    padding: 20px;
-    border-radius: 29px;
-    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
-    margin: 20px auto;
-    width: 15%;
-    text-align: center;
-}
-
-.languages {
-  width: 183.93px;
-  background-color: #e7f0ec;
-  border-radius: 14px;
-  position: relative;
-  margin: auto;
-}
-
-.tools {
-  width: 300px;
-  height: 847.06px;
+.container-tools {
   background-color: white;
-  border-radius: 30px;
+  padding: 20px;
+  border-radius: 29px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  margin: 20px auto;
+  width: 220px;
   text-align: center;
 }
+
+.category {
+  position: relative;
+  margin-bottom: 40px;
+}
+
+.pill-label {
+  background-color: #000000;
+  color: #FFFFFF;
+  padding: 4px 14px;
+  border-radius: 999px;
+  width: fit-content;
+  margin: 0 auto;
+  position: absolute;
+  top: -13px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 12px;
+  z-index: 1;
+}
+
+.icon-card {
+  background-color: #e7f0ec;
+  border-radius: 14px;
+  padding: 40px 20px 20px 20px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+  justify-items: center;
+  margin-top: 20px;
+}
+
+.icon-card img {
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
+}
+
 
 /* Experience section */
 .container-experience {
