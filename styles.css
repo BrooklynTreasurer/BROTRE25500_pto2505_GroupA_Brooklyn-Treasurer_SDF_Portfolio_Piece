@@ -1,17 +1,53 @@
 body{
     background-image:url(images/background.png) ;
-    color: #1f2937;
-    font-family: 'Inter', sans-serif;
-    padding: 40px;
+}
+
+.profile-image{
+    width: 300px;
+    height: 300px;
+    border-radius: 20px;
+    margin-top: 63px;
+    display: block;
+}
+
+.sidebar{
+    display: flex;
+    margin-top: 63px;
+    margin-left: 53px;
+}
+
+.flex-prof{
+    display: flex;
+    margin-top: 400px;
+}
+
+.container{
+    width: 80%;
+    padding: 20px;
+    background-color: white;
+    border-radius: 29px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    margin: 20px auto;
+}
+
+#container-bio{
+    width: 994px;
+    padding:  59px 69px;
+    margin-top: 63px;
+    gap:10px;
+    background-color: white;
+    border-radius: 29px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
 
 }
 
-.resume-wrapper{
-  max-width: 1100px;
-  margin: auto;
-  display: grid;
-  grid-template-columns: 300px 1fr;
-  gap: 20px;
+.container-proficiency{
+    width: 560px;
+    height: 420px;
+    padding: 20px;
+    background-color: white;
+    border-radius: 20px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    margin: 20px auto;
 }
-
 
