@@ -133,18 +133,36 @@ body{
   position: relative;
 }
 
-.project::before {
-  content: "❤";
-  position: absolute;
-  top: 16px;
-  right: 16px;
-  font-size: 16px;
-  color: #d85c3f;
-}
 
 .project-grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
   gap: 30px;
   padding: 20px;
+}
+
+.heart {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  font-size: 18px;
+  cursor: pointer;
+  color: #f97316;
+  transition: transform 0.2s ease;
+}
+
+.heart.liked {
+  color: #ff3b3b;
+  transform: scale(1.3);
+}
+
+.container-experience{
+    width: 80%;
+    padding: 20px;
+    background-color: white;
+    border-radius: 29px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    margin: 20px auto;
+    align-items: center;
+    justify-content: center;
 }
