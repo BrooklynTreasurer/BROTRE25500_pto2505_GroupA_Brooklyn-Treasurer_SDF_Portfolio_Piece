@@ -1,5 +1,6 @@
 body{
     background-image:url(images/background.png) ;
+    font-family: 'Inter', sans-serif;
 }
 
 .profile-image{
@@ -98,4 +99,52 @@ body{
     border-radius: 20px;
     box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
     margin: 20px auto;
+}
+
+/* project sec */
+.container-projects{
+    width: 80%;
+    padding: 20px;
+    background-color: white;
+    border-radius: 29px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    margin: 20px auto;
+    align-items: center;
+    justify-content: center;
+}
+
+.project {
+  background-color: #E7F0EC;
+  padding: 28px;
+  margin-bottom: 24px;
+  border-radius: 29px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
+  transition: transform 0.3s ease, box-shadow 0.3s ease, background-color 0.3s ease;
+  gap: 35px;;
+
+}
+
+.project:hover {
+  transform: scale(1.02);
+  background-color: #4A8B70;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+  cursor: pointer;
+  color: white;
+  position: relative;
+}
+
+.project::before {
+  content: "❤";
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  font-size: 16px;
+  color: #d85c3f;
+}
+
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 30px;
+  padding: 20px;
 }
