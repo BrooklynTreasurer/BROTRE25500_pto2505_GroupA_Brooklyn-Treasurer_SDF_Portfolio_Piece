@@ -46,7 +46,7 @@ body{
 /* proficency area */
 .container-proficiency{
     width: 560px;
-    height: 420px;
+    height: 440px;
     padding: 20px;
     background-color: white;
     border-radius: 20px;
@@ -55,7 +55,7 @@ body{
 }
 
 .progress-bar{
-    border-radius: 8px;
+    border-radius: 12px;
     overflow: hidden;
     height: 20px;
     margin-bottom: 12px;
@@ -64,8 +64,9 @@ body{
 .progress-bar .skill{
     display: block;
     height: 100%;
-    background-color: #4c7c67;
-
+    background-color: #4A8B70;
+    border-radius: 8px;
+    
 }
 
 .skill.html{width: 90%;}
@@ -88,12 +89,12 @@ body{
     background-color: #f0f0f0;
     padding: 12px 16px;
     border-radius: 20px;
-    font-size: 14px;
+    font-size: 17px;
     color: #333;
 }
 .container-skills{
     width: 560px;
-    height: 420px;
+    height: 440px;
     padding: 20px;
     background-color: white;
     border-radius: 20px;
@@ -158,8 +159,8 @@ body{
   transform: scale(1.3);
 }
 
-/* Experinece Section */
-.container-experience{
+/* Education Section */
+.container-education {
     width: 80%;
     padding: 20px;
     background-color: white;
