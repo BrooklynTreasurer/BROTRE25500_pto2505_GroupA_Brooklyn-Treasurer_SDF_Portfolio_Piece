@@ -305,3 +305,25 @@ body{
   transition: transform 0.3s ease, box-shadow 0.3s ease, background-color 0.3s ease;
   display: flex;
 }
+
+.mostrecent {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  background-color: #d76239;
+  color: white;
+  font-size: 12px;
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-weight: bold;
+}
+
+footer{
+    color: white;
+    width: 80%;
+    padding: 20px;
+    background-color: #D76239;
+    border-radius: 29px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    margin: 20px auto;
+}
