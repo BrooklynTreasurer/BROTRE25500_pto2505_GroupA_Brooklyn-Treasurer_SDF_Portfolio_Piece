@@ -16,9 +16,10 @@ body{
     margin-left: 53px;
 }
 
-.flex-prof{
+#flex-prof{
     display: flex;
-    margin-top: 400px;
+    margin-top: 30px;
+    gap: 20px;
 }
 
 .container{
@@ -41,6 +42,7 @@ body{
 
 }
 
+/* proficency area */
 .container-proficiency{
     width: 560px;
     height: 420px;
@@ -51,3 +53,33 @@ body{
     margin: 20px auto;
 }
 
+.progress-bar{
+    background-color:;
+    border-radius: 8px;
+    overflow: hidden;
+    height: 10px;
+    margin-bottom: 12px;
+}
+
+.progress-bar .skill{
+    display: block;
+    height: 100%;
+    background-color: #4c7c67;
+
+}
+
+.skill.html{width: 90%;}
+.skill.css{width: 80%;}
+.skill.javascript{width: 20%;}
+.skill.react{width: 5%;}
+
+/* skills */
+.container-skills{
+    width: 560px;
+    height: 420px;
+    padding: 20px;
+    background-color: white;
+    border-radius: 20px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    margin: 20px auto;
+}
