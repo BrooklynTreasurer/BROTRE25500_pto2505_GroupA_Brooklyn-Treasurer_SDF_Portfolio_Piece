@@ -139,9 +139,10 @@ body{
 
 .project,
 .project1 {
+ font-size: 18px;
   display: flex;
   flex-direction: column;
-  gap: 20px;
+  gap: 10px;
   background-color: #E7F0EC;
   height: 581px;
   width: 280px;
@@ -186,7 +187,8 @@ body{
 
 /* Education Section */
 .container-education {
-    width: 80%;
+    width: 994px;
+    height: 847px;
     padding: 20px;
     background-color: white;
     border-radius: 29px;
@@ -234,6 +236,8 @@ body{
 
 /* Tools section */
 .container-tools {
+    width: 300px;
+    height: 840px;
   background-color: white;
   padding: 20px;
   border-radius: 29px;
