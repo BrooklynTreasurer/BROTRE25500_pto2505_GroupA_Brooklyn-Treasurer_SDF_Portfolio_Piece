@@ -78,6 +78,12 @@ body{
     margin: 20px auto;
 }
 
+.levels {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
 .progress-bar{
     border-radius: 12px;
     overflow: hidden;
@@ -383,15 +389,13 @@ footer{
   }
 
   .sidebar {
-    flex-direction: row;
     justify-content: center;
-    gap: 12px;
-    margin: 16px auto;
+    margin: 16px 10px;
   }
 
   .profile-image {
-    width: 120px;
-    height: 120px;
+    width: 147px;
+    height: 137px;
     border-radius: 20px;
     margin: 0;
   }
@@ -449,7 +453,6 @@ footer{
     border-radius: 6px;
   }
 
-  /* ✅ Fix: Keep skills in horizontal wrapping layout */
   .skills-list {
     display: flex;
     flex-wrap: wrap;
@@ -464,7 +467,6 @@ footer{
     white-space: nowrap;
   }
 
-  /* ✅ Fix: 2-column grid for project cards */
   .project-grid {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
@@ -480,8 +482,7 @@ footer{
   }
 
   .heart-year {
-    flex-direction: column;
-    gap: 10px;
+    gap: 70px;
     margin-bottom: 12px;
   }
 
@@ -489,12 +490,12 @@ footer{
   .school1,
   .experience,
   .experience1 {
-    flex-direction: column;
     padding: 16px;
     gap: 10px;
   }
 
   .mostrecent {
+
     position: static;
     margin-top: 10px;
     align-self: flex-start;
@@ -506,10 +507,21 @@ footer{
     padding: 16px;
   }
 
+    .category-flex {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+    }
+
+    .pill-label {
+        font-size: 8px;
+        padding: 2px 8px;
+    }
+
   .icon-card {
     grid-template-columns: repeat(3, 1fr);
-    gap: 16px;
-    padding: 16px;
+    gap: 10px;
+    padding: 6px;
   }
 
   .icon-card img {
@@ -524,7 +536,7 @@ footer{
 
   .container-projects {
   width: 95%;
-  padding: 16px;
+  padding: 14px 4px;
   margin: 16px auto;
   border-radius: 20px;
   box-shadow: 0 0 10px rgba(0,0,0,0.1);
