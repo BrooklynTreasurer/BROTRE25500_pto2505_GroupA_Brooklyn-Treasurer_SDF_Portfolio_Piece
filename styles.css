@@ -61,8 +61,8 @@ body{
 /* proficency area */
 .container-proficiency{
     width: 560px;
-    height: 440px;
-    padding: 20px;
+    height: 420px;
+    padding: 41px 28px;
     background-color: white;
     border-radius: 20px;
     box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
@@ -87,7 +87,6 @@ body{
 .skill.html{width: 90%;}
 .skill.css{width: 80%;}
 .skill.javascript{width: 20%;}
-.skill.react{width: 5%;}
 
 
 /* skills */
@@ -98,20 +97,24 @@ body{
     box-shadow: 0 2px 8px rgba(0, 0, 0, 0.0.5);
     display: flex;
     flex-wrap: wrap;
-    gap: 16px;
+    gap: 28px;
 }
-.skills-list li{
+
+.skills-list li {
     background-color: #4A8B7021;
     padding: 12px 16px;
     border-radius: 20px;
-    font-size: 17px;
+    font-size: 20px;
     color: #000000;
     font-weight: 400;
+    white-space: nowrap;
 }
+
 .container-skills{
-    width: 560px;
-    height: 440px;
-    padding: 20px;
+    width: 700px;
+    height: 439px;
+    padding: 35px;
+    gap: 39px;
     background-color: white;
     border-radius: 20px;
     box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
@@ -123,36 +126,37 @@ body{
     text-align: center;
 }
 .container-projects{
-    width: 80%;
+    width: 1318px;
+    height: 755px;
     padding: 20px;
     background-color: white;
     border-radius: 29px;
     box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
     margin: 20px auto;
     align-items: center;
-    justify-content: center;
+    justify-content: space-between;
 }
 
-.project {
+.project,
+.project1 {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
   background-color: #E7F0EC;
+  height: 581px;
+  width: 280px;
   padding: 28px;
   margin-bottom: 24px;
   border-radius: 29px;
   box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
   transition: transform 0.3s ease, box-shadow 0.3s ease, background-color 0.3s ease;
-  gap: 35px;;
 }
 
 .project1 {
-  color:white;
   background-color: #4A8B70;
-  padding: 28px;
-  margin-bottom: 24px;
-  border-radius: 29px;
-  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
-  transition: transform 0.3s ease, box-shadow 0.3s ease, background-color 0.3s ease;
-  gap: 35px;;
+  color: white;
 }
+
 
 .project:hover {
   transform: scale(1.02);
@@ -166,10 +170,12 @@ body{
 
 .project-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
-  gap: 30px;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 35px;
   padding: 20px;
+  justify-content: center; /* Center the grid */
 }
+
 
 .heart-year {
   display: flex;
